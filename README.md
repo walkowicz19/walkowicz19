@@ -51,7 +51,7 @@ Information Systems student and tech content creator.
 🇧🇷 **Português**
 
 Sou o **Matheus Nery**, 20 anos, de Brasília — DF.
-Estudante de Sistemas de Informação e criador de conteúdo de tecnologia.
+Estudante de Sistemas de Informação.
 
 - 🔭 Construindo ferramentas para devs, agentes de IA e integrações enterprise.
 - 🦀 Explorando **Rust** para sistemas performáticos e determinísticos.

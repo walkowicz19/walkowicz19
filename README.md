@@ -1,6 +1,6 @@
 <!-- ====================== HEADER ANIMADO ====================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:161616,50:002D9C,100:0F62FE&height=200&section=header&text=Matheus%20Nery&fontSize=60&fontColor=F4F4F4&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Agentic%20Systems%20%7C%20%20%7C%20Rust&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:161616,50:002D9C,100:0F62FE&height=200&section=header&text=Matheus%20Nery&fontSize=60&fontColor=F4F4F4&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Agentic%20Systems%20%7C%20%20%%20Rust&descAlignY=58&descSize=18" width="100%" />
 </div>
 
 <!-- ====================== TYPING ANIMADO ====================== -->
